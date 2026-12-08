@@ -46,30 +46,30 @@
 
 ## اسکرین‌شات‌ها
 
-<details>
-<summary>برای باز شدن کلیک کنید</summary>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/01-overview-dark.png"><img alt="Overview" src="./media/01-overview-light.png" width="96%"></picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./media/01-overview-dark.png">
-  <img alt="Overview" src="./media/01-overview-light.png">
-</picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/02-inbounds-dark.png"><img alt="Inbounds" src="./media/02-inbounds-light.png" width="48%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/03-client-dark.png"><img alt="Clients" src="./media/03-client-light.png" width="48%"></picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./media/02-add-inbound-dark.png">
-  <img alt="Inbounds" src="./media/02-add-inbound-light.png">
-</picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/04-group-dark.png"><img alt="Groups" src="./media/04-group-light.png" width="48%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/07-configs-dark.png"><img alt="Xray configs" src="./media/07-configs-light.png" width="48%"></picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./media/03-add-client-dark.png">
-  <img alt="Add client" src="./media/03-add-client-light.png">
-</picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/06-settings-dark.png"><img alt="Settings" src="./media/06-settings-light.png" width="48%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/08-api-docs-dark.png"><img alt="API docs" src="./media/08-api-docs-light.png" width="48%"></picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./media/05-add-nodes-dark.png">
-  <img alt="Configs" src="./media/05-add-nodes-light.png">
-</picture>
-
-</details>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/02-add-inbound-dark.png"><img alt="Add inbound" src="./media/02-add-inbound-light.png" width="31%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/03-add-client-dark.png"><img alt="Add client" src="./media/03-add-client-light.png" width="31%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./media/05-add-nodes-dark.png"><img alt="Add node" src="./media/05-add-nodes-light.png" width="31%"></picture>
+</p>
 
 ## شروع سریع
 
