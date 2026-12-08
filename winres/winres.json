@@ -8,10 +8,10 @@
     "#1": {
       "0409": {
         "identity": {
-          "name": "3x-ui",
+          "name": "TD-UI",
           "version": ""
         },
-        "description": "3X-UI web panel for Xray-core",
+        "description": "TD-UI web panel for Xray-core",
         "minimum-os": "win7",
         "execution-level": "as invoker",
         "ui-access": false,
@@ -39,12 +39,12 @@
         "info": {
           "0409": {
             "CompanyName": "MHSanaei",
-            "FileDescription": "3X-UI web panel for Xray-core",
+            "FileDescription": "TD-UI web panel for Xray-core",
             "FileVersion": "",
-            "InternalName": "3x-ui",
-            "LegalCopyright": "3X-UI contributors, licensed under GPL-3.0",
+            "InternalName": "TD-UI",
+            "LegalCopyright": "TD-UI, based on 3X-UI contributors, licensed under GPL-3.0",
             "OriginalFilename": "3x-ui.exe",
-            "ProductName": "3X-UI",
+            "ProductName": "TD-UI",
             "ProductVersion": ""
           }
         }
