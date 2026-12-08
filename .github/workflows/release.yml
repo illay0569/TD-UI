@@ -1,4 +1,4 @@
-name: Release 3X-UI
+name: Release TD-UI
 
 on:
   workflow_dispatch:
